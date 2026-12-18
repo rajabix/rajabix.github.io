@@ -15,6 +15,12 @@ I am using [Type on Strap](https://github.com/Sylhare/Type-on-Strap) A free and 
 * 🛠 Syntax Highlighting: Easily customisable [Base16](https://github.com/chriskempson/base16)
 * Free of rights images from [pexels](https://www.pexels.com/)
 
+# How to run locally
+```
+cd project/path
+bundle install
+bundle exec jekyll serve
+```
 ## License
 
 This theme is licensed under the [The MIT License (MIT)](https://raw.githubusercontent.com/Sylhare/Type-on-Strap/master/LICENSE)
