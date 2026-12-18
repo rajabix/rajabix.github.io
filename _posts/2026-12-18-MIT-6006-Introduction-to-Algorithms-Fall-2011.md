@@ -5,8 +5,8 @@ title: MIT 6.006 Introduction to Algorithms - Fall 2011
 tags: [algorithms, data structures, graph algorithms, dynamic programming]
 color: black
 author: Ryan
-feature-img: "assets/img/pexels/scrabble.webp"
-thumbnail: "assets/thumbnails/pexels/scrabble.jpg"
+feature-img: "assets/img/pexels/mit-6-006-fall-2011-1340x750.webp"
+thumbnail: "assets/thumbnails/pexels/mit-6-006-fall-2011-900x500.webp"
 categories: [cscourses]
 excerpt_separator: <!--more-->
 videos:
@@ -109,6 +109,7 @@ videos:
 MIT 6.006 Introduction to Algorithms is a classic course covering data structures, algorithms, and their analysis. Topics include asymptotic notation, recurrences, heaps, priority queues, hash tables, dynamic programming, divide-and-conquer, greedy algorithms, graph algorithms (BFS, DFS, shortest paths), and an introduction to computational complexity. The course emphasizes writing correct algorithms, proving their correctness, and analyzing their running time, providing a solid foundation for further study in computer science and engineering.
 
 ---
+
 <!--more-->
 
 **📋 Quick Course Facts**
